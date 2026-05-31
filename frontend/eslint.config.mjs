@@ -12,6 +12,11 @@ const eslintConfig = defineConfig([
     "out/**",
     "build/**",
     "next-env.d.ts",
+    // Build output directories
+    "dist/**",
+    "node_modules/**",
+    // Auto-generated Wails bindings
+    "wailsjs/**",
   ]),
 ]);
 
